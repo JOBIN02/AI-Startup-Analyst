@@ -1,0 +1,13 @@
+# Core Google Cloud dependencies
+google-cloud-documentai>=2.34.4
+google-cloud-storage>=2.33.0
+google-cloud-bigquery>=3.36.0
+google-cloud-aiplatform>=1.120.0
+
+# Web framework & server
+fastapi
+uvicorn
+
+# File and PDF processing
+PyPDF2
+python-multipart
